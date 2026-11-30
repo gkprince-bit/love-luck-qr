@@ -1,9 +1,11 @@
 
-const CACHE_NAME = "love-luck-v2";
+const CACHE_NAME = "love-luck-v3";
 const FILES_TO_CACHE = [
   "./",
   "./manifest.json",
 "./app-icon.svg",
+  "./app-icon-192.png",
+"./app-icon-512.png",
   "./index.html",
   "./qr_designs.html",
   "./qr_colors.html",
